@@ -1,0 +1,3 @@
+{
+  "exec": "node -r sucrase/register"
+}
